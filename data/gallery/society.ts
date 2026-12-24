@@ -21,7 +21,6 @@ import photo141 from "@/images/141-aesha-mohammadzai.jpg";
 import photo145 from "@/images/145-costa-concordia.jpg";
 import photo147 from "@/images/147-sandy-hook.jpg";
 import photo148 from "@/images/148-a-final-embrace-rana-plaza.jpg";
-import photo150 from "@/images/150-call-me-caitlyn.jpg";
 import photo157 from "@/images/157-notre-dame-fire.jpg";
 import photo164 from "@/images/164-native-american-overlooking-the-railroad.jpg";
 import photo168 from "@/images/168-outside-looking-in.jpg";
@@ -460,26 +459,6 @@ export const society: GalleryPhoto[] = [
         "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Final_Embrace",
-  },
-  {
-    id: "150-call-me-caitlyn",
-    src: photo150,
-    title: "Call Me Caitlyn",
-    category: "Society",
-    date: "2015-07",
-    description:
-      "Annie Leibovitz's Vanity Fair cover introduced Caitlyn Jenner to the world and became a landmark in transgender visibility.",
-    photographer: "Annie Leibovitz",
-    credits: {
-      author: "Annie Leibovitz",
-      source: "English Wikipedia",
-      license: "Fair use",
-      freeToReuse: false,
-      sourcePage: "https://en.wikipedia.org/wiki/File:VanityFairJuly2015.jpg",
-      usageNote:
-        "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Caitlyn_Jenner",
   },
   {
     id: "157-notre-dame-fire",

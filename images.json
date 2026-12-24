@@ -1,6 +1,6 @@
 {
   "title": "The Most Important Images in History",
-  "count": 144,
+  "count": 143,
   "images": [
     {
       "id": 1,
@@ -1653,24 +1653,6 @@
         "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Final_Embrace"
-    },
-    {
-      "id": 150,
-      "title": "Call Me Caitlyn",
-      "category": "Culture",
-      "date": "2015-07",
-      "description": "Annie Leibovitz's Vanity Fair cover introduced Caitlyn Jenner to the world and became a landmark in transgender visibility.",
-      "photographer": "Annie Leibovitz",
-      "image": "images/150-call-me-caitlyn.jpg",
-      "credits": {
-        "author": "Annie Leibovitz",
-        "source": "English Wikipedia",
-        "license": "Fair use",
-        "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:VanityFairJuly2015.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Caitlyn_Jenner"
     },
     {
       "id": 151,
