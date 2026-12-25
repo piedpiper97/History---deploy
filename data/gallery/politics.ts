@@ -55,16 +55,20 @@ export const politics: GalleryPhoto[] = [
     title: "Lenin in Sverdlov Square",
     category: "Politics",
     date: "1920-05-05",
-    description: "Lenin at a rally for Red Army troops in Moscow on 5 May 1920. Trotsky stood beside the podium in photos of this speech and was later erased from Soviet versions, a famous case of image manipulation.",
+    description:
+      "Lenin at a rally for Red Army troops in Moscow on 5 May 1920. Trotsky stood beside the podium in photos of this speech and was later erased from Soviet versions, a famous case of image manipulation.",
     photographer: "Grigori Goldstein",
     credits: {
       author: "Grigory Petrovich Goldstein",
-      source: "http://www.scalarchives.it/web/dettaglio_immagine_adv.asp?idImmagine=B007454&posizione=5&numImmagini=130&prmset=on&SC_PROV=COLL&IdCollection=88516&SC_Lang=eng&Sort=5",
+      source:
+        "http://www.scalarchives.it/web/dettaglio_immagine_adv.asp?idImmagine=B007454&posizione=5&numImmagini=130&prmset=on&SC_PROV=COLL&IdCollection=88516&SC_Lang=eng&Sort=5",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:After_Lenin_Speech_1920.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:After_Lenin_Speech_1920.jpg",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Censorship_of_images_in_the_Soviet_Union",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Censorship_of_images_in_the_Soviet_Union",
   },
   {
     id: "033-gandhi-and-the-spinning-wheel",
@@ -72,15 +76,18 @@ export const politics: GalleryPhoto[] = [
     title: "Gandhi and the Spinning Wheel",
     category: "Politics",
     date: "1946",
-    description: "Mahatma Gandhi sits reading beside his spinning wheel, or charkha. He urged Indians to spin their own cloth instead of buying British textiles, and the wheel became a symbol of self-reliance and the fight for independence. LIFE photographer Margaret Bourke-White took the picture, which became famous after his assassination in 1948.",
+    description:
+      "Mahatma Gandhi sits reading beside his spinning wheel, or charkha. He urged Indians to spin their own cloth instead of buying British textiles, and the wheel became a symbol of self-reliance and the fight for independence. LIFE photographer Margaret Bourke-White took the picture, which became famous after his assassination in 1948.",
     photographer: "Margaret Bourke-White / LIFE",
     credits: {
       author: "Margaret Bourke-White / LIFE",
       source: "Your copy, images/ghandi.jpg; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://time.com/3639043/gandhi-and-his-spinning-wheel-the-story-behind-an-iconic-photo",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://time.com/3639043/gandhi-and-his-spinning-wheel-the-story-behind-an-iconic-photo",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Charkha_(spinning_wheel)",
   },
@@ -90,15 +97,19 @@ export const politics: GalleryPhoto[] = [
     title: "The Falling Soldier",
     category: "Politics",
     date: "1936-09-05",
-    description: "Robert Capa's image of a Republican militiaman at the moment of death in the Spanish Civil War. Its authenticity is still debated.",
+    description:
+      "Robert Capa's image of a Republican militiaman at the moment of death in the Spanish Civil War. Its authenticity is still debated.",
     photographer: "Robert Capa",
     credits: {
       author: "Robert Capa",
-      source: "© Cornell Capa (For reproduction please contact Magnum Photos, http://www.magnumphotos.com/)",
+      source:
+        "© Cornell Capa (For reproduction please contact Magnum Photos, http://www.magnumphotos.com/)",
       license: "Fair use",
       freeToReuse: false,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Capa,_Death_of_a_Loyalist_Soldier.jpg",
-      usageNote: "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
+      sourcePage:
+        "https://en.wikipedia.org/wiki/File:Capa,_Death_of_a_Loyalist_Soldier.jpg",
+      usageNote:
+        "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/The_Falling_Soldier",
   },
@@ -108,14 +119,17 @@ export const politics: GalleryPhoto[] = [
     title: "Bloody Saturday",
     category: "Politics",
     date: "1937-08-28",
-    description: "A crying baby amid the bombed ruins of Shanghai South Railway Station, which turned world opinion against Japan's invasion of China.",
+    description:
+      "A crying baby amid the bombed ruins of Shanghai South Railway Station, which turned world opinion against Japan's invasion of China.",
     photographer: "H. S. 'Newsreel' Wong",
     credits: {
       author: "H. S. Wong",
-      source: "File:This terrified baby was almost the only human being left alive in Shanghai's South Station after brutal Japanese... - NARA - 535557.tif",
+      source:
+        "File:This terrified baby was almost the only human being left alive in Shanghai's South Station after brutal Japanese... - NARA - 535557.tif",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Bloody_Saturday,_Shanghai.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Bloody_Saturday,_Shanghai.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Bloody_Saturday_(photograph)",
   },
@@ -125,14 +139,17 @@ export const politics: GalleryPhoto[] = [
     title: "Warsaw Ghetto boy",
     category: "Politics",
     date: "1943",
-    description: "A boy raises his hands at gunpoint during the destruction of the Warsaw Ghetto, a symbol of the Holocaust.",
+    description:
+      "A boy raises his hands at gunpoint during the destruction of the Warsaw Ghetto, a symbol of the Holocaust.",
     photographer: "Unknown (Stroop Report)",
     credits: {
       author: "Unknown (Stroop Report)",
-      source: "en:Image:Warsaw-Ghetto-Josef-Bloesche-HRedit.jpg uploaded by United States Holocaust Museum This is a retouched picture, which means that it has been digitally altered from its original version. Modif",
+      source:
+        "en:Image:Warsaw-Ghetto-Josef-Bloesche-HRedit.jpg uploaded by United States Holocaust Museum This is a retouched picture, which means that it has been digitally altered from its original version. Modif",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Warsaw_Ghetto_boy",
   },
@@ -142,14 +159,17 @@ export const politics: GalleryPhoto[] = [
     title: "Into the Jaws of Death",
     category: "Politics",
     date: "1944-06-06",
-    description: "US troops wade ashore at Omaha Beach on D-Day, the start of the liberation of Western Europe.",
+    description:
+      "US troops wade ashore at Omaha Beach on D-Day, the start of the liberation of Western Europe.",
     photographer: "Robert F. Sargent",
     credits: {
       author: "Chief Photographer's Mate (CPHoM) Robert F. Sargent",
-      source: "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+      source:
+        "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Into_the_Jaws_of_Death",
   },
@@ -159,14 +179,17 @@ export const politics: GalleryPhoto[] = [
     title: "Yalta Conference",
     category: "Politics",
     date: "1945-02",
-    description: "Churchill, Roosevelt and Stalin meet to shape postwar Europe.",
+    description:
+      "Churchill, Roosevelt and Stalin meet to shape postwar Europe.",
     photographer: "US Army Signal Corps",
     credits: {
       author: "US government photographer",
-      source: "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+      source:
+        "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Yalta_Conference",
   },
@@ -176,14 +199,17 @@ export const politics: GalleryPhoto[] = [
     title: "Buchenwald liberation",
     category: "Politics",
     date: "1945-04-16",
-    description: "Prisoners in their bunks at Buchenwald days after liberation. Elie Wiesel is in the second row.",
+    description:
+      "Prisoners in their bunks at Buchenwald days after liberation. Elie Wiesel is in the second row.",
     photographer: "Pvt. H. Miller, US Army",
     credits: {
       author: "Private H. Miller. (Army)",
-      source: "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+      source:
+        "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Buchenwald_Slave_Laborers_Liberation.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Buchenwald_Slave_Laborers_Liberation.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Buchenwald_concentration_camp",
   },
@@ -193,16 +219,20 @@ export const politics: GalleryPhoto[] = [
     title: "Raising a Flag over the Reichstag",
     category: "Politics",
     date: "1945-05-02",
-    description: "A Soviet soldier raises the flag over Berlin's Reichstag, marking the defeat of Nazi Germany.",
+    description:
+      "A Soviet soldier raises the flag over Berlin's Reichstag, marking the defeat of Nazi Germany.",
     photographer: "Yevgeny Khaldei",
     credits: {
       author: "Yevgeny Khaldei / Adam Cuerden",
-      source: "Internet portal of the Ministry of Defense of Russia mil.ru archive",
+      source:
+        "Internet portal of the Ministry of Defense of Russia mil.ru archive",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Raising_a_flag_over_the_Reichstag_-_Restoration.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Raising_a_flag_over_the_Reichstag_-_Restoration.jpg",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Raising_a_Flag_over_the_Reichstag",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Raising_a_Flag_over_the_Reichstag",
   },
   {
     id: "055-nagasaki-mushroom-cloud",
@@ -210,7 +240,8 @@ export const politics: GalleryPhoto[] = [
     title: "Nagasaki mushroom cloud",
     category: "Politics",
     date: "1945-08-09",
-    description: "The atomic bombing of Nagasaki, three days after Hiroshima. Japan surrendered days later.",
+    description:
+      "The atomic bombing of Nagasaki, three days after Hiroshima. Japan surrendered days later.",
     photographer: "Charles Levy",
     credits: {
       author: "Charles Levy",
@@ -219,7 +250,8 @@ export const politics: GalleryPhoto[] = [
       freeToReuse: true,
       sourcePage: "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
   },
   {
     id: "064-rosa-parks-fingerprinted",
@@ -227,14 +259,17 @@ export const politics: GalleryPhoto[] = [
     title: "Rosa Parks fingerprinted",
     category: "Politics",
     date: "1956-02-22",
-    description: "Rosa Parks is fingerprinted after her arrest as a leader of the Montgomery bus boycott, which began when she refused to give up her bus seat on 1 December 1955.",
+    description:
+      "Rosa Parks is fingerprinted after her arrest as a leader of the Montgomery bus boycott, which began when she refused to give up her bus seat on 1 December 1955.",
     photographer: "Unknown photographer (Associated Press)",
     credits: {
       author: "Gene Herrick for the Associated Press; restored by Adam Cuerden",
-      source: "https://collections.si.edu/search/detail/edanmdm:npg_NPG.2013.76?q=record_ID%3Dnpg_NPG.2013.76",
+      source:
+        "https://collections.si.edu/search/detail/edanmdm:npg_NPG.2013.76?q=record_ID%3Dnpg_NPG.2013.76",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Rosa_Parks",
   },
@@ -244,14 +279,17 @@ export const politics: GalleryPhoto[] = [
     title: "Elizabeth Eckford, Little Rock",
     category: "Politics",
     date: "1957-09-04",
-    description: "Fifteen-year-old Elizabeth Eckford walks to school through a jeering crowd as Little Rock Central High School is desegregated.",
+    description:
+      "Fifteen-year-old Elizabeth Eckford walks to school through a jeering crowd as Little Rock Central High School is desegregated.",
     photographer: "Will Counts",
     credits: {
       author: "Ira Wilmer Counts Jr.",
-      source: "Distributed by the Associated Press and published in numerous newspapers without copyright notice. For example: Battle Creek Enquirer The Courier-Journal (Louisville, KY) The Daily Oklahoman (Oklahoma",
+      source:
+        "Distributed by the Associated Press and published in numerous newspapers without copyright notice. For example: Battle Creek Enquirer The Courier-Journal (Louisville, KY) The Daily Oklahoman (Oklahoma",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Elizabeth_Eckford.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Elizabeth_Eckford.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_Eckford",
   },
@@ -261,14 +299,16 @@ export const politics: GalleryPhoto[] = [
     title: "Guerrillero Heroico",
     category: "Politics",
     date: "1960-03-05",
-    description: "Alberto Korda's portrait of Che Guevara, reportedly the most reproduced photograph in history.",
+    description:
+      "Alberto Korda's portrait of Che Guevara, reportedly the most reproduced photograph in history.",
     photographer: "Alberto Korda",
     credits: {
       author: "Alberto Korda, restored by Adam Cuerden",
       source: "Minerva Auctions",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Guerrillero_Heroico",
   },
@@ -278,11 +318,13 @@ export const politics: GalleryPhoto[] = [
     title: "Leap into Freedom",
     category: "Politics",
     date: "1961-08-15",
-    description: "East German soldier Conrad Schumann jumps over barbed wire into West Berlin two days after the Berlin Wall went up.",
+    description:
+      "East German soldier Conrad Schumann jumps over barbed wire into West Berlin two days after the Berlin Wall went up.",
     photographer: "Peter Leibing",
     credits: {
       author: "Peter Leibing",
-      source: "Time: 100 Photographs: The Most Influential Images of All Time: Leap into Freedom Originally distributed by the Associated Press and published in numerous newspapers. See for example the Globe-Gazette",
+      source:
+        "Time: 100 Photographs: The Most Influential Images of All Time: Leap into Freedom Originally distributed by the Associated Press and published in numerous newspapers. See for example the Globe-Gazette",
       license: "PD-US",
       freeToReuse: true,
       sourcePage: "https://en.wikipedia.org/wiki/File:Leap_into_Freedom.jpeg",
@@ -295,31 +337,37 @@ export const politics: GalleryPhoto[] = [
     title: "March on Washington",
     category: "Politics",
     date: "1963-08-28",
-    description: "A quarter of a million people gather at the Lincoln Memorial, where Martin Luther King Jr. delivered 'I Have a Dream'.",
+    description:
+      "A quarter of a million people gather at the Lincoln Memorial, where Martin Luther King Jr. delivered 'I Have a Dream'.",
     photographer: "US Information Agency",
     credits: {
       author: "US Information Agency",
-      source: "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsca.04296.This tag does not indicate the copyright status of the attached w",
+      source:
+        "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsca.04296.This tag does not indicate the copyright status of the attached w",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
   },
   {
     id: "071-the-burning-monk",
     src: photo071,
-    title: "Thích Quảng Đức",
+    title: "The Burning Monk",
     category: "Politics",
     date: "1963-06-11",
-    description: "Portrait of the Buddhist monk who burned himself to death in Saigon in 1963 to protest the persecution of Buddhists. Malcolm Browne's photograph of the act ('The Burning Monk') is copyrighted and not included.",
+    description:
+      "Portrait of the Buddhist monk who burned himself to death in Saigon in 1963 to protest the persecution of Buddhists. Malcolm Browne's photograph of the act ('The Burning Monk') is copyrighted and not included.",
     photographer: "Thích Đồng Thanh (painting)",
     credits: {
       author: "Thích Đồng Thanh",
       source: "Own work",
       license: "CC BY-SA 4.0",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:B%E1%BB%93_t%C3%A1t_Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:B%E1%BB%93_t%C3%A1t_Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/The_Burning_Monk",
   },
@@ -329,16 +377,20 @@ export const politics: GalleryPhoto[] = [
     title: "Lyndon B. Johnson sworn in on Air Force One",
     category: "Politics",
     date: "1963-11-22",
-    description: "LBJ takes the oath of office beside Jacqueline Kennedy hours after President Kennedy's assassination.",
+    description:
+      "LBJ takes the oath of office beside Jacqueline Kennedy hours after President Kennedy's assassination.",
     photographer: "Cecil Stoughton",
     credits: {
       author: "Cecil W. Stoughton",
-      source: "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+      source:
+        "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:LBJOathOfOffice1963.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:LBJOathOfOffice1963.jpg",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/First_inauguration_of_Lyndon_B._Johnson",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/First_inauguration_of_Lyndon_B._Johnson",
   },
   {
     id: "075-saigon-execution",
@@ -346,14 +398,17 @@ export const politics: GalleryPhoto[] = [
     title: "Saigon Execution",
     category: "Politics",
     date: "1968-02-01",
-    description: "General Nguyễn Ngọc Loan executes a Viet Cong prisoner during the Tet Offensive, shifting American opinion on the Vietnam War.",
+    description:
+      "General Nguyễn Ngọc Loan executes a Viet Cong prisoner during the Tet Offensive, shifting American opinion on the Vietnam War.",
     photographer: "Eddie Adams",
     credits: {
       author: "Eddie Adams / Associated Press",
-      source: "https://www.nytimes.com/2018/02/01/world/asia/vietnam-execution-photo.html",
+      source:
+        "https://www.nytimes.com/2018/02/01/world/asia/vietnam-execution-photo.html",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Saigon_Execution.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Saigon_Execution.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Saigon_Execution",
   },
@@ -363,14 +418,17 @@ export const politics: GalleryPhoto[] = [
     title: "The Terror of War ('Napalm Girl')",
     category: "Politics",
     date: "1972-06-08",
-    description: "Nine-year-old Phan Thị Kim Phúc runs from a napalm attack in Vietnam. The image won the Pulitzer and helped end the war.",
+    description:
+      "Nine-year-old Phan Thị Kim Phúc runs from a napalm attack in Vietnam. The image won the Pulitzer and helped end the war.",
     photographer: "Nick Ut",
     credits: {
       author: "Nick Ut",
-      source: "Original publication: several newspapers in 1972; immediate: https://www.dailynews.com/wp-content/uploads/2025/01/Media_Photograph_Challenged_73908.jpg",
+      source:
+        "Original publication: several newspapers in 1972; immediate: https://www.dailynews.com/wp-content/uploads/2025/01/Media_Photograph_Challenged_73908.jpg",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:The_Terror_of_War_(hi-res).jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:The_Terror_of_War_(hi-res).jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/The_Terror_of_War",
   },
@@ -380,14 +438,17 @@ export const politics: GalleryPhoto[] = [
     title: "Hector Pieterson, Soweto uprising",
     category: "Politics",
     date: "1976-06-16",
-    description: "Mbuyisa Makhubo carries the dying 12-year-old Hector Pieterson after police fired on students, galvanizing the fight against apartheid.",
+    description:
+      "Mbuyisa Makhubo carries the dying 12-year-old Hector Pieterson after police fired on students, galvanizing the fight against apartheid.",
     photographer: "Sam Nzima",
     credits: {
       author: "Sam Nzima",
-      source: "https://www.theguardian.com/world/2016/jun/16/soweto-uprising-40-years-on-hector-pieterson-image-shocked-the-world",
+      source:
+        "https://www.theguardian.com/world/2016/jun/16/soweto-uprising-40-years-on-hector-pieterson-image-shocked-the-world",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Mbuyisa_Makhubu_carries_Hector_Pieterson_at_Soweto_Uprising.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Mbuyisa_Makhubu_carries_Hector_Pieterson_at_Soweto_Uprising.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Hector_Pieterson",
   },
@@ -397,15 +458,19 @@ export const politics: GalleryPhoto[] = [
     title: "Tank Man",
     category: "Politics",
     date: "1989-06-05",
-    description: "An unknown man stands in front of a column of tanks the day after the Tiananmen Square massacre in Beijing.",
+    description:
+      "An unknown man stands in front of a column of tanks the day after the Tiananmen Square massacre in Beijing.",
     photographer: "Jeff Widener",
     credits: {
       author: "Jeff Widener",
-      source: "Published by The Associated Press, originally photographed by Jeff Widener",
+      source:
+        "Published by The Associated Press, originally photographed by Jeff Widener",
       license: "Fair use",
       freeToReuse: false,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Tank_Man_(Tiananmen_Square_protester).jpg",
-      usageNote: "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
+      sourcePage:
+        "https://en.wikipedia.org/wiki/File:Tank_Man_(Tiananmen_Square_protester).jpg",
+      usageNote:
+        "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Tank_Man",
   },
@@ -415,15 +480,18 @@ export const politics: GalleryPhoto[] = [
     title: "Fall of the Berlin Wall",
     category: "Politics",
     date: "1989-11-09",
-    description: "Berliners climb the Wall at the Brandenburg Gate as the border opens, signaling the end of the Cold War.",
+    description:
+      "Berliners climb the Wall at the Brandenburg Gate as the border opens, signaling the end of the Cold War.",
     photographer: "Not confirmed",
     credits: {
       author: "Not confirmed",
-      source: "Your copy, images/berlin-wall.avif; original source not recorded",
+      source:
+        "Your copy, images/berlin-wall.avif; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
       sourcePage: "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
   },
@@ -433,15 +501,19 @@ export const politics: GalleryPhoto[] = [
     title: "Nelson Mandela",
     category: "Politics",
     date: "1990-02-11",
-    description: "Nelson Mandela raises his fist beside his wife Winnie as he walks free after 27 years in prison. Four years later he became South Africa's first Black president, ending apartheid.",
+    description:
+      "Nelson Mandela raises his fist beside his wife Winnie as he walks free after 27 years in prison. Four years later he became South Africa's first Black president, ending apartheid.",
     photographer: "Not confirmed",
     credits: {
       author: "Not confirmed",
-      source: "Your copy, images/nelson-mandela.avif; original source not recorded",
+      source:
+        "Your copy, images/nelson-mandela.avif; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://www.sahistory.org.za/content/nelson-mandela-released-prison-11-february-1990",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://www.sahistory.org.za/content/nelson-mandela-released-prison-11-february-1990",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Nelson_Mandela",
   },
@@ -451,14 +523,16 @@ export const politics: GalleryPhoto[] = [
     title: "Hair Like Mine",
     category: "Politics",
     date: "2009-05-08",
-    description: "Five-year-old Jacob Philadelphia touches President Obama's head to see if his hair felt like his own.",
+    description:
+      "Five-year-old Jacob Philadelphia touches President Obama's head to see if his hair felt like his own.",
     photographer: "Pete Souza",
     credits: {
       author: "Pete Souza",
       source: "White House Flickr Account",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Boy_feeling_Barack_Obama%27s_hair.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Boy_feeling_Barack_Obama%27s_hair.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Hair_Like_Mine",
   },
@@ -468,14 +542,16 @@ export const politics: GalleryPhoto[] = [
     title: "The Situation Room",
     category: "Politics",
     date: "2011-05-01",
-    description: "President Obama and his national security team watch the raid that killed Osama bin Laden.",
+    description:
+      "President Obama and his national security team watch the raid that killed Osama bin Laden.",
     photographer: "Pete Souza",
     credits: {
       author: "Pete Souza",
       source: "White House Flickr Feed",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_await_updates_on_bin_Laden.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_await_updates_on_bin_Laden.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Situation_Room_(photograph)",
   },
@@ -485,15 +561,18 @@ export const politics: GalleryPhoto[] = [
     title: "Arab Spring protests",
     category: "Politics",
     date: "2011-02-01",
-    description: "A vast crowd fills Cairo's Tahrir Square to demand that President Hosni Mubarak step down. The Arab Spring had begun in Tunisia weeks earlier and spread across the Middle East and North Africa. Mubarak resigned ten days after this photo.",
+    description:
+      "A vast crowd fills Cairo's Tahrir Square to demand that President Hosni Mubarak step down. The Arab Spring had begun in Tunisia weeks earlier and spread across the Middle East and North Africa. Mubarak resigned ten days after this photo.",
     photographer: "Amr Abdallah Dalsh / Reuters",
     credits: {
       author: "Amr Abdallah Dalsh / Reuters",
-      source: "Your copy, images/111-arab-spring-protests.jpg; original source not recorded",
+      source:
+        "Your copy, images/111-arab-spring-protests.jpg; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
       sourcePage: "https://en.wikipedia.org/wiki/Arab_Spring",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Arab_Spring",
   },
@@ -503,14 +582,16 @@ export const politics: GalleryPhoto[] = [
     title: "George Floyd protests",
     category: "Politics",
     date: "2020-05",
-    description: "Protesters fill streets across the US and the world after the murder of George Floyd by a police officer.",
+    description:
+      "Protesters fill streets across the US and the world after the murder of George Floyd by a police officer.",
     photographer: "Unknown photographer",
     credits: {
       author: "Dan Aasland",
       source: "Flickr",
       license: "CC BY-SA 2.0",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Minneapolis_05-28-20_(49947863357).jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Minneapolis_05-28-20_(49947863357).jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/George_Floyd_protests",
   },
@@ -520,17 +601,22 @@ export const politics: GalleryPhoto[] = [
     title: "Toppling of Saddam Hussein's statue",
     category: "Politics",
     date: "2003-04-09",
-    description: "A US Marine watches as the statue of Saddam Hussein falls in Baghdad's Firdos Square, the image that came to stand for the collapse of his regime.",
+    description:
+      "A US Marine watches as the statue of Saddam Hussein falls in Baghdad's Firdos Square, the image that came to stand for the collapse of his regime.",
     photographer: "Goran Tomasevic / Reuters (attribution to confirm)",
     credits: {
       author: "Goran Tomasevic / Reuters (attribution to confirm)",
-      source: "Your copy in public/photos/iraq.webp; original source not recorded",
+      source:
+        "Your copy in public/photos/iraq.webp; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://patrickwitty.substack.com/p/the-toppling-of-saddams-statue-act-c70",
-      usageNote: "Copyrighted press photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://patrickwitty.substack.com/p/the-toppling-of-saddams-statue-act-c70",
+      usageNote:
+        "Copyrighted press photo. Get permission or a licence from the rights holder before publishing.",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Saddam_Hussein_statue_destruction",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Saddam_Hussein_statue_destruction",
   },
   {
     id: "135-west-bank-separation-wall",
@@ -538,14 +624,16 @@ export const politics: GalleryPhoto[] = [
     title: "West Bank separation wall",
     category: "Politics",
     date: "2004-08",
-    description: "Palestinian children run towards the separation barrier Israel was building in the West Bank. In July 2004 the International Court of Justice had advised that its route inside the territory was illegal.",
+    description:
+      "Palestinian children run towards the separation barrier Israel was building in the West Bank. In July 2004 the International Court of Justice had advised that its route inside the territory was illegal.",
     photographer: "Justin McIntosh",
     credits: {
       author: "Justin McIntosh",
       source: "Own work Original image Image:Palestine occupation63.jpg",
       license: "CC BY 2.0",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Palestinian_children_and_Israeli_wall.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Palestinian_children_and_Israeli_wall.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/West_Bank_barrier",
   },
@@ -555,14 +643,16 @@ export const politics: GalleryPhoto[] = [
     title: "2008 financial crisis",
     category: "Politics",
     date: "2008-09-15",
-    description: "The Lehman Brothers headquarters in New York on the day the bank filed the largest bankruptcy in US history, turning a mortgage crisis into a global one.",
+    description:
+      "The Lehman Brothers headquarters in New York on the day the bank filed the largest bankruptcy in US history, turning a mortgage crisis into a global one.",
     photographer: "Robert Scoble",
     credits: {
       author: "Robert Scoble",
       source: "Lehman Brothers Headquarters on Bankruptcy Day",
       license: "CC BY 2.0",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/2008_financial_crisis",
   },
@@ -572,7 +662,8 @@ export const politics: GalleryPhoto[] = [
     title: "Brexit bus",
     category: "Politics",
     date: "2016",
-    description: "The Vote Leave campaign bus and its disputed claim that the UK sent the EU £350 million a week, which became the symbol of the 2016 referendum.",
+    description:
+      "The Vote Leave campaign bus and its disputed claim that the UK sent the EU £350 million a week, which became the symbol of the 2016 referendum.",
     photographer: "Not confirmed",
     credits: {
       author: "Not confirmed",
@@ -580,7 +671,8 @@ export const politics: GalleryPhoto[] = [
       license: "All rights reserved",
       freeToReuse: false,
       sourcePage: "https://en.wikipedia.org/wiki/Vote_Leave_bus",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Vote_Leave_bus",
   },
@@ -590,14 +682,17 @@ export const politics: GalleryPhoto[] = [
     title: "Charlottesville",
     category: "Politics",
     date: "2017-08-12",
-    description: "White nationalists carry Nazi and Confederate flags at the Unite the Right rally in Charlottesville, Virginia. Hours later one of them drove into counter-protesters, killing Heather Heyer.",
+    description:
+      "White nationalists carry Nazi and Confederate flags at the Unite the Right rally in Charlottesville, Virginia. Hours later one of them drove into counter-protesters, killing Heather Heyer.",
     photographer: "Anthony Crider",
     credits: {
-      author: "Anthony Crider; cropped by Beyond My Ken (talk) 20:37, 9 April 2018 (UTC)",
-      source: "Charlottesville \"Unite the Right\" Rally",
+      author:
+        "Anthony Crider; cropped by Beyond My Ken (talk) 20:37, 9 April 2018 (UTC)",
+      source: 'Charlottesville "Unite the Right" Rally',
       license: "CC BY 2.0",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Charlottesville_%27Unite_the_Right%27_Rally_(35780274914)_crop.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Charlottesville_%27Unite_the_Right%27_Rally_(35780274914)_crop.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Unite_the_Right_rally",
   },
@@ -607,14 +702,16 @@ export const politics: GalleryPhoto[] = [
     title: "Kim Jong Un and Moon Jae-in",
     category: "Politics",
     date: "2018-04-27",
-    description: "The leaders of North and South Korea shake hands inside the Peace House at Panmunjom on the day Kim stepped over the border line and became the first North Korean leader to enter the South since the Korean War.",
+    description:
+      "The leaders of North and South Korea shake hands inside the Peace House at Panmunjom on the day Kim stepped over the border line and became the first North Korean leader to enter the South since the Korean War.",
     photographer: "Cheong Wa Dae (Blue House)",
     credits: {
       author: "Cheongwadae / Blue House",
       source: "http://www.president.go.kr/img_KR/2018/04/2018042704.jpg",
       license: "KOGL Type 1",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:2018_inter-Korean_summit_01.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:2018_inter-Korean_summit_01.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/April_2018_inter-Korean_summit",
   },
@@ -624,15 +721,19 @@ export const politics: GalleryPhoto[] = [
     title: "Merkel and Trump at the G7",
     category: "Politics",
     date: "2018-06-09",
-    description: "Angela Merkel leans across the table towards Donald Trump, who sits with folded arms, during tense talks at the G7 summit in Canada. The German government released the photo and it quickly went viral.",
+    description:
+      "Angela Merkel leans across the table towards Donald Trump, who sits with folded arms, during tense talks at the G7 summit in Canada. The German government released the photo and it quickly went viral.",
     photographer: "Jesco Denzel / German Federal Government",
     credits: {
       author: "Jesco Denzel / German Federal Government",
-      source: "Your copy, images/donald-trump-angela-merkel.jpg; original source not recorded",
+      source:
+        "Your copy, images/donald-trump-angela-merkel.jpg; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://time.com/5307314/donald-trump-angela-merkel-g-7-photograph",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://time.com/5307314/donald-trump-angela-merkel-g-7-photograph",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/44th_G7_summit",
   },
@@ -642,16 +743,19 @@ export const politics: GalleryPhoto[] = [
     title: "Death of Queen Elizabeth II",
     category: "Politics",
     date: "2022-09-18",
-    description: "Soldiers stand vigil around the Queen's coffin in Westminster Hall. About 250,000 people queued to file past after her 70-year reign ended.",
+    description:
+      "Soldiers stand vigil around the Queen's coffin in Westminster Hall. About 250,000 people queued to file past after her 70-year reign ended.",
     photographer: "Katie Chan",
     credits: {
       author: "Katie Chan",
       source: "Own work",
       license: "CC BY-SA 4.0",
       freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Elizabeth_II_Lying-in-State_-_03.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Elizabeth_II_Lying-in-State_-_03.jpg",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Elizabeth_II",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Elizabeth_II",
   },
   {
     id: "163-hitler-at-the-buckeberg",
@@ -659,17 +763,21 @@ export const politics: GalleryPhoto[] = [
     title: "Hitler at the Bückeberg",
     category: "Politics",
     date: "1934-10",
-    description: "Adolf Hitler walks through saluting crowds at the Reich Harvest Festival on the Bückeberg, one of the Nazi regime's largest propaganda rallies.",
+    description:
+      "Adolf Hitler walks through saluting crowds at the Reich Harvest Festival on the Bückeberg, one of the Nazi regime's largest propaganda rallies.",
     photographer: "Not confirmed",
     credits: {
       author: "Not confirmed",
       source: "Your copy in public/photos/hitler.avif",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://rarehistoricalphotos.com/reichserntedankfest-rally-thanksgiving-celebration-reich-1934/",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://rarehistoricalphotos.com/reichserntedankfest-rally-thanksgiving-celebration-reich-1934/",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Reich_Harvest_Thanksgiving_Festival",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Reich_Harvest_Thanksgiving_Festival",
   },
   {
     id: "165-goebbels-eyes-of-hate",
@@ -677,7 +785,8 @@ export const politics: GalleryPhoto[] = [
     title: "Goebbels: Eyes of Hate",
     category: "Politics",
     date: "1933-09",
-    description: "Joseph Goebbels glares at the camera in Geneva, a look often said to have followed his learning that photographer Alfred Eisenstaedt was Jewish.",
+    description:
+      "Joseph Goebbels glares at the camera in Geneva, a look often said to have followed his learning that photographer Alfred Eisenstaedt was Jewish.",
     photographer: "Alfred Eisenstaedt",
     credits: {
       author: "Alfred Eisenstaedt",
@@ -685,7 +794,8 @@ export const politics: GalleryPhoto[] = [
       license: "All rights reserved",
       freeToReuse: false,
       sourcePage: "https://time.com/3880669/goebbels-in-geneva-1933-beh",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Joseph_Goebbels",
   },
@@ -695,15 +805,18 @@ export const politics: GalleryPhoto[] = [
     title: "Stalin in 1941",
     category: "Politics",
     date: "1941-08",
-    description: "An unguarded, exhausted-looking Stalin in the first summer of the German invasion.",
+    description:
+      "An unguarded, exhausted-looking Stalin in the first summer of the German invasion.",
     photographer: "Editor of Komsomolskaya Pravda (name not given)",
     credits: {
       author: "Editor of Komsomolskaya Pravda (name not given)",
       source: "Your copy in public/photos/Stalin-rare-photo.jpg",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://rarehistoricalphotos.com/unauthorized-photo-of-stalin-1941/",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://rarehistoricalphotos.com/unauthorized-photo-of-stalin-1941/",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Joseph_Stalin",
   },
@@ -713,15 +826,18 @@ export const politics: GalleryPhoto[] = [
     title: "Defeated soldier returns home",
     category: "Politics",
     date: "1946",
-    description: "A German prisoner of war returns to Frankfurt to find his home bombed and his family gone.",
+    description:
+      "A German prisoner of war returns to Frankfurt to find his home bombed and his family gone.",
     photographer: "Tony Vaccaro",
     credits: {
       author: "Tony Vaccaro",
       source: "Your copy in public/photos/german-soldier.jpeg",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://rarehistoricalphotos.com/german-soldier-returns-home-1946/",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://rarehistoricalphotos.com/german-soldier-returns-home-1946/",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Tony_Vaccaro",
   },
@@ -731,7 +847,8 @@ export const politics: GalleryPhoto[] = [
     title: "South African Women's March",
     category: "Politics",
     date: "1956-08-09",
-    description: "About 20,000 women march to the Union Buildings in Pretoria to protest against pass laws for Black women.",
+    description:
+      "About 20,000 women march to the Union Buildings in Pretoria to protest against pass laws for Black women.",
     photographer: "Not confirmed",
     credits: {
       author: "Not confirmed",
@@ -739,7 +856,8 @@ export const politics: GalleryPhoto[] = [
       license: "All rights reserved",
       freeToReuse: false,
       sourcePage: "https://en.wikipedia.org/wiki/Women's_March_(South_Africa)",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing. The file's own label says 1955; confirm the date.",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing. The file's own label says 1955; confirm the date.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Women's_March_(South_Africa)",
   },
@@ -749,15 +867,18 @@ export const politics: GalleryPhoto[] = [
     title: "Iraqi man comforts his son",
     category: "Politics",
     date: "2003-03-31",
-    description: "A hooded Iraqi prisoner comforts his four-year-old son behind razor wire near Najaf. World Press Photo of the Year.",
+    description:
+      "A hooded Iraqi prisoner comforts his four-year-old son behind razor wire near Najaf. World Press Photo of the Year.",
     photographer: "Jean-Marc Bouju / AP",
     credits: {
       author: "Jean-Marc Bouju / AP",
       source: "Your copy in public/photos/iraqi-man.jpg",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://www.worldpressphoto.org/collection/photo-contest/2004/jean-marc-bouju/1",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://www.worldpressphoto.org/collection/photo-contest/2004/jean-marc-bouju/1",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Jean-Marc_Bouju",
   },
@@ -767,16 +888,19 @@ export const politics: GalleryPhoto[] = [
     title: "Nsala of Wala",
     category: "Politics",
     date: "1904-05-14",
-    description: "Nsala, a Congolese man, looks at the severed hand and foot of his five-year-old daughter, Boali. Guards of the Abir Congo Company had killed her after his village fell short of its rubber quota. The photo was used in the campaign against King Leopold II's brutal rule of the Congo Free State.",
+    description:
+      "Nsala, a Congolese man, looks at the severed hand and foot of his five-year-old daughter, Boali. Guards of the Abir Congo Company had killed her after his village fell short of its rubber quota. The photo was used in the campaign against King Leopold II's brutal rule of the Congo Free State.",
     photographer: "Alice Seeley Harris",
     credits: {
       author: "Alice Seeley Harris",
       source: "Wikimedia Commons",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Nsala_of_Wala_with_His_Daughter’s_Hand_and_Foot.png",
+      sourcePage:
+        "https://en.wikipedia.org/wiki/File:Nsala_of_Wala_with_His_Daughter’s_Hand_and_Foot.png",
     },
-    wikipedia: "https://en.wikipedia.org/wiki/Nsala_of_Wala_in_the_Nsongo_District",
+    wikipedia:
+      "https://en.wikipedia.org/wiki/Nsala_of_Wala_in_the_Nsongo_District",
   },
   {
     id: "190-man-refusing-the-nazi-salute",
@@ -784,14 +908,16 @@ export const politics: GalleryPhoto[] = [
     title: "The man who refused to salute",
     category: "Politics",
     date: "1936-06-13",
-    description: "Shipyard workers in Hamburg raise their arms in the Nazi salute at a ship launch while one man stands with his arms crossed. He is usually named as August Landmesser, who was punished for his relationship with a Jewish woman, but another family believes he is Gustav Wegert.",
+    description:
+      "Shipyard workers in Hamburg raise their arms in the Nazi salute at a ship launch while one man stands with his arms crossed. He is usually named as August Landmesser, who was punished for his relationship with a Jewish woman, but another family believes he is Gustav Wegert.",
     photographer: "Unknown",
     credits: {
       author: "Unknown",
       source: "Wikimedia Commons (cropped)",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Shipyard_worker_refuses_to_give_the_Nazi_salute.jpg",
+      sourcePage:
+        "https://en.wikipedia.org/wiki/File:Shipyard_worker_refuses_to_give_the_Nazi_salute.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/August_Landmesser",
   },
@@ -801,14 +927,16 @@ export const politics: GalleryPhoto[] = [
     title: "The Last Jew in Vinnitsa",
     category: "Politics",
     date: "1941-07-28",
-    description: "A member of Einsatzgruppe C, a Nazi death squad, is about to shoot a Jewish man kneeling at the edge of a mass grave in Ukraine. The title comes from words written on the back of a print, but research suggests the photo was probably taken in Berdychiv.",
+    description:
+      "A member of Einsatzgruppe C, a Nazi death squad, is about to shoot a Jewish man kneeling at the edge of a mass grave in Ukraine. The title comes from words written on the back of a print, but research suggests the photo was probably taken in Berdychiv.",
     photographer: "Unknown",
     credits: {
       author: "Unknown",
       source: "Wikimedia Commons",
       license: "Public domain",
       freeToReuse: true,
-      sourcePage: "https://en.wikipedia.org/wiki/File:The_last_Jew_in_Vinnitsa,_1941.jpg",
+      sourcePage:
+        "https://en.wikipedia.org/wiki/File:The_last_Jew_in_Vinnitsa,_1941.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/The_Last_Jew_in_Vinnitsa",
   },
@@ -818,15 +946,18 @@ export const politics: GalleryPhoto[] = [
     title: "Dresden after the bombing",
     category: "Politics",
     date: "1945",
-    description: "A statue on Dresden's town hall tower looks over the ruined city. Allied air raids in February 1945 destroyed the centre and killed around 25,000 people.",
+    description:
+      "A statue on Dresden's town hall tower looks over the ruined city. Allied air raids in February 1945 destroyed the centre and killed around 25,000 people.",
     photographer: "Richard Peter",
     credits: {
       author: "Richard Peter",
       source: "Deutsche Fotothek, via Wikimedia Commons",
       license: "CC BY-SA 3.0 DE",
       freeToReuse: true,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg",
-      usageNote: "Credit Richard Peter / Deutsche Fotothek, link the licence and share changes under the same licence.",
+      sourcePage:
+        "https://en.wikipedia.org/wiki/File:Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg",
+      usageNote:
+        "Credit Richard Peter / Deutsche Fotothek, link the licence and share changes under the same licence.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
   },
@@ -836,15 +967,19 @@ export const politics: GalleryPhoto[] = [
     title: "The last known photo of Hitler",
     category: "Politics",
     date: "1945-04",
-    description: "Adolf Hitler and his adjutant Julius Schaub look over the ruins of the Reich Chancellery in Berlin. It is often called the last photo of him, taken about two days before his suicide on 30 April 1945.",
+    description:
+      "Adolf Hitler and his adjutant Julius Schaub look over the ruins of the Reich Chancellery in Berlin. It is often called the last photo of him, taken about two days before his suicide on 30 April 1945.",
     photographer: "Unknown",
     credits: {
       author: "Unknown",
-      source: "Your copy in public/photos/last-picture-adolf-hitler-1945.jpg; original source not recorded",
+      source:
+        "Your copy in public/photos/last-picture-adolf-hitler-1945.jpg; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler",
   },
@@ -854,15 +989,19 @@ export const politics: GalleryPhoto[] = [
     title: "Survivor of the Rwandan genocide",
     category: "Politics",
     date: "1994",
-    description: "A Hutu man bears deep machete scars across his face. He was attacked by Hutu militia who suspected him of sympathising with the Tutsi during the Rwandan genocide.",
+    description:
+      "A Hutu man bears deep machete scars across his face. He was attacked by Hutu militia who suspected him of sympathising with the Tutsi during the Rwandan genocide.",
     photographer: "James Nachtwey",
     credits: {
       author: "James Nachtwey",
-      source: "Your copy in public/photos/rwandan-genocide.jpg; original source not recorded",
+      source:
+        "Your copy in public/photos/rwandan-genocide.jpg; original source not recorded",
       license: "All rights reserved",
       freeToReuse: false,
-      sourcePage: "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
-      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+      sourcePage:
+        "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
+      usageNote:
+        "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Rwandan_genocide",
   },
